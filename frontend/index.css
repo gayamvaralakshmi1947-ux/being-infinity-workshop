@@ -1,6 +1,9 @@
 body{
     background-color: lightgray;
 }
+body{
+    margin: 0;
+}
 .card{
     border-style: solid;
     border-width: 2px;
@@ -28,4 +31,25 @@ body{
     background-color: burlywood;
     cursor: pointer;
    
+}
+
+.links {
+    background-color: burlywood;
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    border-style: solid;
+}
+.links a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding: 15px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+}
+.links a:hover{
+    background-color: lightblue;
+    cursor: pointer;
 }
